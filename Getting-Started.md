@@ -13,7 +13,8 @@
 List of software and dependencies required to create a successful dev environment:
 
 * [Visual Studio 2017 Community](https://visualstudio.microsoft.com/downloads/) (running backend locally)
-  * [AWS Toolkit for Visual Studio 2017](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.AWSToolkitforVisualStudio2017) (required for deploying)
+  * [AWS Toolkit for Visual Studio 2017](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.AWSToolkitforVisualStudio2017) (optional, required for deploying)
+  * [.NET Core 2.1.7 SDK](https://dotnet.microsoft.com/download/dotnet-core/2.1) (optional, required to run backend locally from CLI)
 * [Node.js](https://nodejs.org/en/) (running website locally)
 * [pgAdmin4](https://www.pgadmin.org/download/) (connecting to db locally)
 
