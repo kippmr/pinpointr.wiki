@@ -1,6 +1,9 @@
 ## Contents
 1. <a href="#pre">Prerequisite Software</a>
 1. <a href="#dev">Launching Dev Environments</a>
+  1. <a href="#backend">Launch Backend and Website Locally</a>
+  1. <a href="#android">Launch Android App Locally</a>
+  1. <a href="#database">Access Database Locally</a>
 1. <a href="#train">Training TensorFlow Model</a>
 1. <a href="#deploy">AWS Deployment</a>
 
@@ -20,7 +23,9 @@ Download and install the above listed software, all other dependencies will be b
 
 ## Launching Dev Environment
 
-### Launch Backend and Website locally
+<a name="backend" />
+
+### Launch Backend and Website Locally
 The backend and website is ran locally inside of Visual Studio by the following steps:
 
 1. Clone the repository
@@ -39,9 +44,13 @@ The website will now launch to https://localhost:5001/
 
 View and test the API by adding [/swagger](https://localhost:5001/swagger) to the end of localhost:5001
 
+<a name="android" />
+
 ###  Launch Android App Locally
 
-### Access database locally
+<a name="database" />
+
+### Access Database Locally
 Database is accessed by connecting to the host in pgAdmin4 following these steps:
 
 1. Run pgAdmin4
