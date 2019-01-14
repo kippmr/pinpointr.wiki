@@ -1,9 +1,9 @@
 ## Contents
 1. <a href="#pre">Prerequisite Software</a>
 1. <a href="#dev">Launching Dev Environments</a>
-  1. <a href="#backend">Launch Backend and Website Locally</a>
-  1. <a href="#android">Launch Android App Locally</a>
-  1. <a href="#database">Access Database Locally</a>
+   1. <a href="#backend">Launch Backend and Website Locally</a>
+   1. <a href="#android">Launch Android App Locally</a>
+   1. <a href="#database">Access Database Locally</a>
 1. <a href="#train">Training TensorFlow Model</a>
 1. <a href="#deploy">AWS Deployment</a>
 
