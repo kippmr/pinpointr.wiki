@@ -1,3 +1,5 @@
+Brief instructions on setting up the development environment and running apps locally/ deploying to the server
+
 ## Contents
 1. <a href="#pre">Prerequisite Software</a>
 1. <a href="#dev">Launching Dev Environments</a>
