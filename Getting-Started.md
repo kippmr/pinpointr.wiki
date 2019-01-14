@@ -1,6 +1,7 @@
 ## Contents
 1. <a href="#pre">Prerequisite Software</a>
 1. <a href="#dev">Launching Dev Environments</a>
+1. <a href="#train">Training TensorFlow Model</a>
 1. <a href="#deploy">AWS Deployment</a>
 
 <a name="pre" />
@@ -49,6 +50,10 @@ Database is accessed by connecting to the host in pgAdmin4 following these steps
 4. Under "Connection" tab fill out Host/Port/Username/Password according to appsettings.json file, alternatively ask @kippmr for login credentials
 5. Check "Save Password"
 6. Click "Save"
+
+<a name="train" />
+
+## Training TensorFlow Model
 
 <a name="deploy" />
 
