@@ -38,6 +38,8 @@ The website will now launch to https://localhost:5001/
 
 View and test the API by adding [/swagger](https://localhost:5001/swagger) to the end of localhost:5001
 
+###  Launch Android App Locally
+
 ### Access database locally
 Database is accessed by connecting to the host in pgAdmin4 following these steps:
 
