@@ -178,13 +178,10 @@ protoc object_detection/protos/*.proto --python_out=.
 5. Add the libraries to the existing python path
 
 ```# From tensorflow/models/research/
-export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim```
+export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
+```
 
-####Processing the images
-
-
-
-
+#### Processing the images
 ## AWS Deployment
 **To deploy successfully you must get AWS login credentials from @kippmr**
 
