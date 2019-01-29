@@ -72,6 +72,20 @@ Database is accessed by connecting to the host in pgAdmin4 following these steps
 
 ## Training TensorFlow Model
 
+### Dataset Gathering 
+#### Video to Image Conversion
+
+Take a video (or several) of the object, moving around the object, getting as many different angles and different lighting combinations as possible. Make sure you are keeping the object in focus at all times of the video.
+
+
+1. Go to Video Directory
+```bash
+ffmpeg -i training_photos.mp4 thumb%04d.jpg -hide_banner
+```
+
+2. Move photos to folder in tf_files with folder name as category name (NOTE: must be at least 2 category folders). Also remember to remove the video (.mp4) files
+
+### Image Classification Model Instructions
 1. Put your Dataset Directory in the tf_files Directory
 
 The dataset should contain a root and list of sub-directories, with the root named as the set of classes/objects, and each subdirectory named as a class/object and filled with images of that class/object. Note: there must be at least 2 class directories.
@@ -144,21 +158,11 @@ cp tf_files/retrained_labels.txt android/SceneSense/app/src/main/assets/labels.t
 9. Run the App 
 
 
-### Video to Image Conversion
-
-Take a video (or several) of the object, moving around the object, getting as many different angles and different lighting combinations as possible. Make sure you are keeping the object in focus at all times of the video.
-
-
-1. Go to Video Directory
-```bash
-ffmpeg -i training_photos.mp4 thumb%04d.jpg -hide_banner
-```
-
-2. Move photos to folder in tf_files with folder name as category name (NOTE: must be at least 2 category folders). Also remember to remove the video (.mp4) files 
+ 
 <a name="deploy" />
 
 
-### Training object detection model
+### Object Detection Model Instructions
 #### Installation
 
 1. Install tensorflow if not already installed using these [instructions](https://www.tensorflow.org/install/) 
