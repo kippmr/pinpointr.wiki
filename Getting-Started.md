@@ -166,8 +166,10 @@ ffmpeg -i training_photos.mp4 thumb%04d.jpg -hide_banner
 3. Make sure you have the following libraries installed (https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md)
 4. Compile Protobuf libraries using the following code
 
-```# From tensorflow/models/research/
-protoc object_detection/protos/*.proto --python_out=.```
+```
+# From tensorflow/models/research/
+protoc object_detection/protos/*.proto --python_out=.
+```
 
 5. Add the libraries to the existing python path
 
