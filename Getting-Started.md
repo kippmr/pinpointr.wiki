@@ -181,7 +181,60 @@ protoc object_detection/protos/*.proto --python_out=.
 export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
 ```
 
+
 #### Processing the images
+####Processing the images
+ 
+1. Draw bounding boxes on target items for each image http://labelme2.csail.mit.edu/Release3.0/index.php
+2. Export annotations from xml to csv. Python script available here ___
+3. Split images along with annotations into a training set and test set (training set should be about 80% of the images)
+3. Convert the annotations to tfrecord using this [file] (https://github.com/datitran/raccoon_dataset/blob/master/test_generate_tfrecord.py) and feeding in the corresponding images and annotations
+4. Create a labels map file in this format
+```
+item {
+  id: 1
+  name: 'Coffee Cup'
+}
+```
+
+####Train the model
+1. Download an existing MOBILENET config file from [here] (https://github.com/tensorflow/models/tree/master/research/object_detection/samples/configs) (e.g. ssd_mobilenet_v1_coco.config)
+2. Setup the directory structure as follows
+```
++data
+  -label_map file
+  -train TFRecord file
+  -eval TFRecord file
++models
+  + model
+    -pipeline config file
+    +train
+    +eval
+```
+3. Customize the config file. Variables `input_path`, `label_map_path` of the `train_input_reader` and `eval_input_reader` should point to the corresponding training and test record files, and the label_map file. The `fine_tune_checkpoint` field should point to the models folder and reference MODEL_NAME.cpkt even though that file is not in the folder
+
+#### Running the training
+
+1. Run the local training job using the following command
+```
+# From the tensorflow/models/research/ directory
+PIPELINE_CONFIG_PATH={path to pipeline config file}
+MODEL_DIR={path to model directory}
+NUM_TRAIN_STEPS=50000
+SAMPLE_1_OF_N_EVAL_EXAMPLES=1
+python object_detection/model_main.py \
+    --pipeline_config_path=${PIPELINE_CONFIG_PATH} \
+    --model_dir=${MODEL_DIR} \
+    --num_train_steps=${NUM_TRAIN_STEPS} \
+    --sample_1_of_n_eval_examples=$SAMPLE_1_OF_N_EVAL_EXAMPLES \
+    --alsologtostderr
+```
+2. Run tensorboard to show progress for the training and evaluation 
+```
+tensorboard --logdir=${MODEL_DIR}
+```
+3. Export the model
+
 ## AWS Deployment
 **To deploy successfully you must get AWS login credentials from @kippmr**
 
