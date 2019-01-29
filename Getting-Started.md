@@ -183,7 +183,6 @@ export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
 
 
 #### Processing the images
-####Processing the images
  
 1. Draw bounding boxes on target items for each image http://labelme2.csail.mit.edu/Release3.0/index.php
 2. Export annotations from xml to csv. Python script available here ___
@@ -197,7 +196,7 @@ item {
 }
 ```
 
-####Train the model
+#### Train the model
 1. Download an existing MOBILENET config file from [here] (https://github.com/tensorflow/models/tree/master/research/object_detection/samples/configs) (e.g. ssd_mobilenet_v1_coco.config)
 2. Setup the directory structure as follows
 ```
