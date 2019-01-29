@@ -157,6 +157,28 @@ ffmpeg -i training_photos.mp4 thumb%04d.jpg -hide_banner
 2. Move photos to folder in tf_files with folder name as category name (NOTE: must be at least 2 category folders). Also remember to remove the video (.mp4) files 
 <a name="deploy" />
 
+
+### Training object detection model
+#### Installation
+
+1. Install tensorflow if not already installed using these [instructions](https://www.tensorflow.org/install/) 
+2. Clone the tensorflow repo containing the object detection API https://github.com/tensorflow/models
+3. Make sure you have the following libraries installed (https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md)
+4. Compile Protobuf libraries using the following code
+
+```# From tensorflow/models/research/
+protoc object_detection/protos/*.proto --python_out=.```
+
+5. Add the libraries to the existing python path
+
+```# From tensorflow/models/research/
+export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim```
+
+####Processing the images
+
+
+
+
 ## AWS Deployment
 **To deploy successfully you must get AWS login credentials from @kippmr**
 
