@@ -1,6 +1,6 @@
 1. What ConfigureServices() method does in Startup.cs
 > This is an optional method of startup class. It can be used to configure the services that are used by the application. This method calls first when the application is requested for the first time. Using this method, we can add the services to the DI container, so services are available as a dependency in controller constructor.
-1. Given two given numbers a and b where 1<=a<=b, find the number of perfect squares between a and b using C# or javascript. 
+2. Given two given numbers a and b where 1<=a<=b, find the number of perfect squares between a and b using C# or javascript. 
 > i.e. <br>
 > Input :  a = 3, b = 8<br>
 > Output : 1<br>
