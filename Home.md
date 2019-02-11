@@ -5,6 +5,7 @@ Pinpointr is an app that allows anyone on campus to document an issue on campus 
 
 1. <a href="#ml">Machine Learning</a>
 1. <a href="#arch">Architecture Flowchart</a>
+1. <a href="#api">API Documentation</a>
 1. <a href="#tech">Technology Stack</a>
 
 <a name="arch" />
@@ -22,6 +23,14 @@ Just like the human brain, however, the model is able to adapt and learn to reco
 Photos taken are identified on the android app using machine learning and assigned tags that can be managed by the student. The photo is uploaded to an S3 bucket and tag data in the database. Staff then see the issues as points on the website map.
 
 ![architecture-flowchart](https://github.com/kippmr/pinpointr/blob/all-dev/img/main-flowchart.png)
+
+<a name="api" />
+
+## API Documentation
+API documentation for the current test version can be found inside the Controller.cs files in the [all-dev branch](https://github.com/kippmr/pinpointr/tree/all-dev/solution/pinpointr/pinpointr/Controllers).
+
+For API testing, please run the backend locally by following the [Getting Started guide](https://github.com/kippmr/pinpointr/wiki/Getting-Started#backend) and access swagger by adding **/swagger** to the end of localhost.
+
 <a name="tech" />
 
 ## Technology Stack
