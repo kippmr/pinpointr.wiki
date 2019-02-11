@@ -7,6 +7,9 @@ Brief instructions on setting up the development environment, running apps local
    1. <a href="#android">Launch Android App Locally</a>
    1. <a href="#database">Access Database Locally</a>
 1. <a href="#train">Training TensorFlow Model</a>
+   1. <a href="#dataset">Dataset Gathering</a>
+   1. <a href="#classification">Image Classification Model Instructions</a>
+   1. <a href="#object">Object Detection Model Instructions</a>
 1. <a href="#deploy">AWS Deployment</a>
 
 <a name="pre" />
@@ -72,6 +75,8 @@ Database is accessed by connecting to the host in pgAdmin4 following these steps
 
 ## Training TensorFlow Model
 
+<a name="dataset" />
+
 ### Dataset Gathering 
 #### Video to Image Conversion
 
@@ -84,6 +89,8 @@ ffmpeg -i training_photos.mp4 thumb%04d.jpg -hide_banner
 ```
 
 2. Move photos to folder in tf_files with folder name as category name (NOTE: must be at least 2 category folders). Also remember to remove the video (.mp4) files
+
+<a name="classification" />
 
 ### Image Classification Model Instructions
 1. Put your Dataset Directory in the tf_files Directory
@@ -157,10 +164,7 @@ cp tf_files/retrained_labels.txt android/SceneSense/app/src/main/assets/labels.t
 8. Resync the Gradle (Android Studio)
 9. Run the App 
 
-
- 
-<a name="deploy" />
-
+<a name="object" />
 
 ### Object Detection Model Instructions
 #### Installation
