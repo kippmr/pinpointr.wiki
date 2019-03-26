@@ -26,6 +26,11 @@ Photos taken are identified on the android app using machine learning and assign
 
 <a name="api" />
 
+
+## App Flowchart
+
+![app-flowchart](https://raw.githubusercontent.com/kippmr/pinpointr/sean_azure-dev/poster/PinpointrApp.png)
+
 ## API Documentation
 API documentation for the current test version can be found inside the Controller.cs files in the [all-dev branch](https://github.com/kippmr/pinpointr/tree/all-dev/solution/pinpointr/pinpointr/Controllers).
 
